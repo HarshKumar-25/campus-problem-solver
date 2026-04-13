@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎓 Campus Problem Solver — AI-Powered Campus Issue Management
 
 An AI/ML-powered full-stack web app built with **Next.js** and **OpenRouter AI** for classifying, routing, and tracking campus complaints.
@@ -103,3 +104,6 @@ Categories:
 
 - **Admin:** admin@campus.edu / admin123
 - Create a student account via Register
+=======
+# campus-problem-solver
+>>>>>>> c34ec4c08c64efe838c6e2d9c9fb0be0d7620562
